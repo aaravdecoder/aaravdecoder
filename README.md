@@ -1,16 +1,18 @@
-## Hi there 👋
+### About
 
-<!--
-**aaravdecoder/aaravdecoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently building **Loom**, a minimalistic machine learning and data science library. Open to suggestions, feedback, and feature ideas.
 
-Here are some ideas to get you started:
+* **Strengthening:** Python (NumPy, Pandas, SciPy, Matplotlib), PyTorch, Scikit-learn, Keras, TensorFlow
+* **Want to learn:** Full-stack development (HTML, CSS, Tailwind CSS, JavaScript, TypeScript) and C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Stack
+
+![Python](https://shields.io)
+![NumPy](https://shields.io)
+![Pandas](https://shields.io)
+![SciPy](https://shields.io)
+![Matplotlib](https://shields.io)
+![PyTorch](https://shields.io)
+![TensorFlow](https://shields.io)
+![Keras](https://shields.io)
+![scikit-learn](https://shields.io)
