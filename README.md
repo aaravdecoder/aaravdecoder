@@ -7,11 +7,6 @@ Up and coming AI/ML developer & software engineer
 ### Current Projects:
 * **Loom**: A minimalistic machine learning and data science library using NumPy. I'm open to suggestions, feedback, and feature ideas.
 
-### Goals:
-* Conduct ML research
-* Get better at graphic design
-* Diversify my tech stack
-
 ### Strengthening:
 
 <p>
